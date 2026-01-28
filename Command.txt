@@ -1,0 +1,36 @@
+Task 1: Creating and Renaming Files/Directories
+Command
+mkdir test_dir
+cd test_dir
+touch example.txt
+mv example.txt renamed_example.txt
+
+
+Task 2: Viewing File Contents
+Command
+cat /etc/passwd
+head -n 5 /etc/passwd
+tail -n 5 /etc/passwd
+
+
+Task 4: Zipping and Unzipping Files
+Command
+zip -r test_dir.zip test_dir
+unzip test_dir.zip -d unzipped_dir
+
+
+Task 5: Downloading Files
+Command
+wget https://www.gnu.org/licenses/gpl-3.0.txt
+
+
+Task 6: Changing Permissions
+Command
+touch secure.txt
+chmod 444 secure.txt
+
+
+Task 7: Working with Environment Variables
+Command
+export MY_VAR="Hello, Linux!"
+echo $MY_VAR
